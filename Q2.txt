@@ -1,0 +1,16 @@
+package day1;
+
+public class Program8_Assignment1 {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+      double num1=45.78;
+      int num2=(int)num1;
+      
+      
+      System.out.println(num1);
+      System.out.println(num2);
+      
+	}
+
+}
